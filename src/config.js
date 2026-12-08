@@ -5,7 +5,10 @@ const configOptions = new Map([
   ['upgradeThumbnails', { default: false, desc: 'Upgrade thumbnail quality' }],
   [
     'removeShorts',
-    { default: false, desc: 'Remove Shorts from subscriptions' }
+    {
+      default: true,
+      desc: 'Remove Shorts (home, search, subscriptions, sidebar)'
+    }
   ],
   ['enableSponsorBlock', { default: true, desc: 'Enable SponsorBlock' }],
   [

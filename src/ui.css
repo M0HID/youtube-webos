@@ -122,3 +122,58 @@
   font-size: 1rem;
   color: rgba(255, 255, 255, 0.8);
 }
+
+/* PIN prompt guarding the settings screen */
+.ytaf-pin-container {
+  position: absolute;
+  top: 30%;
+  left: 30%;
+  right: 30%;
+
+  background: rgba(18, 18, 18, 0.95);
+  color: white;
+  border: 0.1rem solid rgb(52 52 52);
+  border-radius: 20px;
+  padding: 1.5em;
+  font-size: 1.4rem;
+  text-align: center;
+  z-index: 1100;
+  outline: none;
+}
+
+.ytaf-pin-container h1 {
+  margin: 0 0 1em;
+  font-size: 1.6rem;
+}
+
+.ytaf-pin-dots {
+  margin: 0.5em 0 1em;
+}
+
+.ytaf-pin-dot {
+  display: inline-block;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin: 0 0.6rem;
+  border: 3px solid white;
+  border-radius: 50%;
+}
+
+.ytaf-pin-dot.filled {
+  background: white;
+}
+
+.ytaf-pin-message {
+  min-height: 1.5em;
+  font-size: 1.2rem;
+}
+
+.ytaf-pin-message.error {
+  color: rgb(255, 80, 80);
+}
+
+.ytaf-pin-hint {
+  margin-top: 0.5em;
+  font-size: 0.9rem;
+  color: #aaa;
+}
