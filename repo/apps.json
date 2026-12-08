@@ -1,0 +1,31 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube",
+      "iconUri": "https://raw.githubusercontent.com/M0HID/youtube-webos/main/assets/extraLargeIcon.png",
+      "shortDescription": "YouTube with Shorts blocked by default and PIN-locked settings.",
+      "manifest": {
+        "id": "youtube.leanback.v4",
+        "version": "0.5.3",
+        "type": "web",
+        "title": "YouTube",
+        "appDescription": "YouTube for LG webOS, with Shorts hidden by default (home, search, subscriptions, sidebar) and settings PIN-locked. Press Green, set a 4-digit PIN the first time, then enter it to open settings.",
+        "iconUri": "https://raw.githubusercontent.com/M0HID/youtube-webos/main/assets/extraLargeIcon.png",
+        "sourceUrl": "https://github.com/M0HID/youtube-webos",
+        "rootRequired": "optional",
+        "ipkUrl": "https://github.com/M0HID/youtube-webos/releases/download/v0.5.3-pin/youtube.leanback.v4_0.5.3_all.ipk",
+        "ipkHash": {
+          "sha256": "f5528d0ef9353e5dc4310237f8e655689e76c83489e7a0b2a6f4591992f932bc"
+        },
+        "ipkSize": 820708
+      }
+    }
+  ]
+}
